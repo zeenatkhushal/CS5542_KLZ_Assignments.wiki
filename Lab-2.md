@@ -1,8 +1,8 @@
-# CS5542 - Assignment # 1 - Due Date : 02/14/2018 at 11:59PM
+# CS5542 - Assignment # 2 - Due Date : 02/14/2018 at 11:59PM
 
 ## Video Annotation, Image Classification
 ## @Authors: Tariq, Zeenat && Shah, Sayed Khushal
-SOURCE CODE: 
+Video Annotation: [Source Code](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/tree/master/Lab%202/Source/Video%20Annotation/Source)
 ### Objectives<br>
 The main objectives for Lab Assignment 2 are:
 1. To build simple application to give the summary of a video by using Clarifai API. Use the OpenImg Library to the key frame images from the clarifai API. <br>
@@ -54,10 +54,13 @@ Execution: <br>
 ### Random Forest Algorithm <br>
 Code: <br>
 Execution: <br>
+### Comparison
+Accuracy
 ### Configuration <br>
 1.  An API key was generated using Clarifai API for annotation. <br>
 2.  Scala 2.11.8 and Java Development Kit(JDK)1.8.0 were configured for Spark. <br>
 ### Limitations <br>
+Version compatibility required for Scala 2.11.8 and JDK 1.8.
 <br>
 ### References
 https://clarifai.com/api <br>
