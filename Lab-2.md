@@ -11,36 +11,36 @@ The main objectives for Lab Assignment 2 are:
 ### Features<br>
 Clarify API, Java, IntelliJ, Spark, Scala. <br>
 ### Steps <br>
-## Video Annotation <br>
+### Video Annotation <br>
 1. Key Frame Images <br>
 The OpenImg library was used to generate frames and mainframes of the videos given in the link below.  <br>
-Video 1: <br>
+Video 1 Link: <br>
 [Video 1](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%202/Source/Video%20Annotation/Source/input/Video1.mp4)<br>
-Video 2:<br>
+Video 2 Link:<br>
 [Video 2](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%202/Source/Video%20Annotation/Source/input/Video2.mp4)<br>
-Video 3:<br>
-https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%202/Source/Video%20Annotation/Source/input/Video3.mp4 <br>
+Video 3 Link:<br>
+[Video 3](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%202/Source/Video%20Annotation/Source/input/Video3.mp4) <br>
 The below images show the code snippet and execution results for key frames generated for all the videos.The summary of image annotation has been built for all 3 videos. <br>
 
-Code Snippet
-Video 1:<br>
+#### Code Snippet
+#### Video 1:<br>
 ![Video 1 code](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%202/Source/Video%20Annotation/Documentation/Video1_Code_Generate.png)<br>
-Results:<br>
+#### Results:<br>
 ![Video 1 Output](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%202/Source/Video%20Annotation/Documentation/Video1_output)
-Summary: <br>
+#### Summary: <br>
 ![Video Summary](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%202/Source/Video%20Annotation/Documentation/Video1_Generated_Summary.png)
-Video 2: <br>
-Code Snippet: <br>
+#### Video 2: <br>
+#### Code Snippet: <br>
 ![Video 2 Code ](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%202/Source/Video%20Annotation/Documentation/Video2_code_Keyframes.png)<br><br>
-Results:<br>
+#### Results:<br>
 ![Video Results](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%202/Source/Video%20Annotation/Documentation/Video2_output.png) <br>
-Summary: <br>
+#### Summary: <br>
 ![Video 2 Summary](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%202/Source/Video%20Annotation/Documentation/Video2_Summary_code.png)<br>
-Video 3:
-Code: ![Video 3 ](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%202/Source/Video%20Annotation/Documentation/Video3_code.png) <br>
-Results: <br>
+#### Video 3:
+#### Code: ![Video 3 ](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%202/Source/Video%20Annotation/Documentation/Video3_code.png) <br>
+#### Results: <br>
 https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%202/Source/Video%20Annotation/Documentation/Video3_Output.png <br>
-Summary: <br>
+#### Summary: <br>
 ![Video 3 Summary](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%202/Source/Video%20Annotation/Documentation/Video3_Summary_Code.png)
 
 ## Image Classification
