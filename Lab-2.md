@@ -55,7 +55,7 @@ Execution: <br>
 Code: <br>
 Execution: <br>
 ### Comparison
-The accuracy obtained in Decision Algorithm was 0.68. The same parameters were taken using Random Forest Algorithm and 0.72 accuracy was achieved. 
+The accuracy obtained in Decision Algorithm and Naive Bayes was 0.68. The same parameters were taken using Random Forest Algorithm and 0.72 accuracy was achieved. 
 ### Configuration <br>
 1.  An API key was generated using Clarifai API for annotation. <br>
 2.  Scala 2.11.8 and Java Development Kit(JDK)1.8.0 were configured for Spark. <br>
