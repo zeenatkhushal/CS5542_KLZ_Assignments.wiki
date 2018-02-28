@@ -6,7 +6,7 @@ Video Annotation:  [Source Code](https://github.com/zeenatkhushal/CS5542_KLZ_Ass
 Image Classification: [Source Code](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/tree/master/Lab%202/Source/Image%20Classification)<br>
 ### Objectives<br>
 The main objectives for Lab Assignment 2 are:
-1. To build simple application to give the summary of a video by using Clarifai API. Use the OpenImg Library to the key frame images from the clarifai API. <br>
+1. To build simple application to give the summary of a video by using Clarifai API. Use the OpenIMAJ Library to the key frame images from the clarifai API. <br>
 2. Classify the images collected from videos by using the Naïve Bayes, Random Forest and Decision Trees Algorithm. <br>
 3. Compare the accuracy of all algorithms. <br>
 ### Features<br>
