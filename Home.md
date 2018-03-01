@@ -29,7 +29,7 @@ The code snippet for the classification of images using Random Forest Algorithm 
 The below images with red lines show the detection of images while the program was executing. <br><br>
 ![Object Detection](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%203/Documentation/Spark%20Programming/Object%20Detection.jpg)<br><br>
 #### Confusion Matrix and Accuracy using Decision Tree Algorithm <br><br>
-Below are the images of result showing accuracy and confusion matrix obtained from Decision Tree algorithm and Random Forest algorithm. The accuracy obtained from decision tree algorithm is higher than the random forest algorithm. <br><br>
+Below are the images of result showing accuracy and confusion matrix obtained. <br><br>
 ![Decision Tree Output](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%203/Documentation/Spark%20Programming/Decision%20Tree%20Ouput.jpg) <br><br>
 ![Random Forest Output](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%203/Documentation/Spark%20Programming/Random%20Forest%20Output.jpg)<br><br>
 ### Android Application <br>
