@@ -14,7 +14,7 @@ Clarify API, Java, IntelliJ, Spark, Scala. <br>
 ### Steps <br>
 ### Video Annotation <br>
 1. Key Frame Images <br>
-The OpenImg library was used to generate frames and mainframes of the videos given in the link below.  <br>
+The OpenIMAJ library was used to generate frames and mainframes of the videos given in the link below.  <br>
 Video 1 Link: <br>
 [Video 1](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%202/Source/Video%20Annotation/Source/input/Video1.mp4)<br>
 Video 2 Link:<br>
