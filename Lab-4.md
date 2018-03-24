@@ -12,7 +12,7 @@ d. Implement SoftMax Classification for your project Dataset. Report accuracy. <
 e. Visualizations (Tensor Board): training and testing both. <br>
 
 ## Features <br>
-Python, Tensorboard, Tensflow  <br>
+Python, Tensorboard, Tensorflow  <br>
 
 ## Steps <br>
 ### Linear Regression <br>
