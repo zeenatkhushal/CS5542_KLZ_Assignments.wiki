@@ -20,7 +20,7 @@ Python, Tensorboard, Tensorflow  <br>
 The data set used is based on csv useful for rental or sales classifieds, the data which has different categories such as “price”, “lot size”, “location” etc, the link to the housing dataset is given below:<br>
 [Dataset](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%204/Source/Linear%20Regression/Housing.csv)<br>
 
-### Steps of Execution for Linear Regression Model
+### Execution for Linear Regression Model
 The program takes a csv files as an input which has different attributes such as Price, location etc. Then selects price and plot size from the data and train the data according to the attributes selected and calculates the costs. The program trains and tests the data and generates the Linear Regression plots based on the cost of the algorithm and finally plots the scatter dots on the graph and constructs the linear Regression Line for the scatter dots plotted using the Linear Regression function. The first graph generated is for original data generated and the second graph is for the tested data generated from the program that is executed. <br>
 The below image show the screen shot of the code for Linear Regression <br><br>
 ![Linear Regression Code](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%204/Documentation/Lab4_Linear_Code.png) <br>
@@ -38,7 +38,7 @@ The below image show the screen shot of the Scatter points and Linear Regression
 The data set used is based on fashion data extracted from fashion-MNIST dataset from the “Zalando’s article”. The dataset consists of different catagories of tshits, shirts etc and also for men and women catagories. The Link to the data set is attached below::<br>
 [Dataset for SoftMax](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/tree/master/Lab%204/Source/SoftMax/fashion)<br>
 
-### Steps of Execution for Softmax Classification
+### Execution for Softmax Classification
 In this program, the data that is used for softmax classification is fashion-MNIST data set. The program takes the data as an input and extract the features of the data. After feature extraction the program trains the data and pass on the trained features to the tensorflow environment by creating a tensorflow session. The tensorboard histograms, scalars and graphs are then generated from the program. After successful training, testing is done for the purpose of accuracy. The program gives us the accuracy for the dataset that was trained previously for the trained model. 
 The below image show the screen shot of the training code<br>
 ![Training Model](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%204/Documentation/Lab4_SoftMax_Code_train.png)
