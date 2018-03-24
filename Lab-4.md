@@ -66,7 +66,7 @@ The below image show the screen shot of the Tensorboard histogram Weight<br>
 <br><br>
 
 ### Configuration<br>
-For this LAB we have to follow our In class programs that were shared during the Lab tutorials. The Linear Regression manual data was plotted on the graphs and Linear Regression was performed while for the Lab we have to take the data from CSV file and filter for the labels that were required and finally applied Linear regression and plotted the result. While for Softmax the code that wa shared during the In class programming session have to be changed for our data for which we used Fasion-MNIST data and report the accuracy which was done successfully.
+For this LAB we had to follow our In class programs that were shared during the Lab tutorials. The Linear Regression manual data was plotted on the graphs and Linear Regression was performed while for the Lab we have to take the data from CSV file and filter for the labels that were required and finally applied Linear regression and plotted the result. While for Softmax the code that was shared during the In class programming session have to be changed for our data for which we used Fashion-MNIST data and report the accuracy which was done successfully.
 
 ### Limitation
 For Linear Regression the only limitation was matplotlib library has to be installed which for softmax the virtual environment does not work and tensorflow 1.0.0 has good result while the latest 1.0.6 was giving some output errors.
