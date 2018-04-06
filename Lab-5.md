@@ -25,7 +25,7 @@ The below image is the screenshot of Tensorboard Scalars<br><br>
 ### Inception Model <br>
 #### Data set & Explanation<br>
 The Data set is used for inception model is in three categories: <br>
-1. Cat 2. Strawberries 3. Umbrellas <br>
+Cat , Strawberries and Umbrellas <br>
 The inception model is a tensor flow model and the main task is to do the prediction on the available data set. the data is first trained and tested after that accuracy is reported, graphs and label were generated. Then for the generated graphs tensorboard was executed and scalars, graphs and histograms were generated for trained and validated data model. <br><br>
 
 The below image is the screenshot of Accuracy that is reported from Inception model <br><br>
