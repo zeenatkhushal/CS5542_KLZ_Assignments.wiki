@@ -23,6 +23,7 @@ In this part of the Lab component, the main task was to select a dataset and cre
 In this application we build an android application which is based on tensorflow lite. The ability of the android application is to recognize the object type on run time. It looks like the mobile is recording a video and going through different objects it detects the object. And while detecting it gives the accuracy of the object the most high percentage object accuracy is nearly the object which is in real. The below screen shots shows the code and screenshots of the android application that were taken during the development and display stage. <br> <br>
 ![Mobile Detection](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%206/Documentation/Screenshot_20180405-180422.png)
 <br><br>
+![Laptop](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%206/Documentation/Screenshot_20180405-180436.png) <br><br>
 ![Code](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/blob/master/Lab%206/Documentation/Tensorflow_Lite_Code.jpg)
 <br><br>
 
