@@ -33,6 +33,6 @@ Web, Android, Flask, Tensorflow lite
 ## Configurations
 The android latest version was configured and tested, Without flask the application is not able to run. The flask was configured to run with android and web
 ## Reference
-www.android.com
-www.tensorflow.com
-www.flask.com
+www.android.com <br>
+www.tensorflow.com <br>
+www.flask.com <br>
