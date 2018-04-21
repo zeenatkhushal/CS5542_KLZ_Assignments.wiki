@@ -1,8 +1,8 @@
-# CS5542 - Assignment No 5<br>
-# Due Date: 04-05-2018 <br>
+# CS5542 - Assignment No 6<br>
+# Due Date: 04-20-2018 <br>
 # Fuzzy Image Classification, Tensorflow REST API & Web, Tensorflow Lite<br>
 # @Authors: Sayed Khushal Shah & Zeenat Tariq<br>
-## Code URL:  <br>
+## Code URL:  [Source Code](https://github.com/zeenatkhushal/CS5542_KLZ_Assignments/tree/master/Lab%206/Source)<br>
 ## Objective <br>
 The main objective for LAB 3 was <br>
 To build android application for
